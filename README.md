@@ -1,76 +1,100 @@
-# Student Performance Analysis Using Python
+# Student Performance Analysis Using Python 📊
 
-## About the Project
-This project analyses student academic performance using Python. It uses Pandas for data analysis and Matplotlib for data visualization.
+## 📌 About the Project
 
-The project analyses marks in four subjects: Python, Maths, English and Computer.
+Student Performance Analysis is a beginner-level data analysis project developed using Python.
 
-## Objectives
-- Analyse student marks.
-- Calculate total and average marks.
-- Identify the highest and lowest scores.
+This project analyses student marks in four subjects: Python, Maths, English, and Computer. It uses Pandas to perform data analysis and Matplotlib to create visual representations of student performance.
+
+## 🎯 Project Objectives
+
+- Calculate total marks of students.
+- Calculate average marks.
+- Identify the highest and lowest marks.
 - Find the class topper.
-- Identify passed and failed students.
+- Analyse student pass and fail results.
 - Calculate the overall pass percentage.
-- Visualise student performance using graphs.
+- Create graphs for better understanding of student performance.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - Python
 - Pandas
 - Matplotlib
 - Google Colab
 - CSV Dataset
 
-## Project Features
+## 📂 Dataset Information
+
+The dataset contains 10 students and their marks in four subjects:
+
+1. Python
+2. Maths
+3. English
+4. Computer
+
+**Passing Criteria:** Students must score at least 40 marks in every subject to pass.
+
+## ✨ Project Features
+
 1. Student Dataset Creation
 2. Total Marks Calculation
 3. Average Marks Calculation
 4. Highest and Lowest Marks
 5. Class Topper Identification
-6. Pass and Fail Analysis
-7. Data Visualization
+6. Pass/Fail Analysis
+7. Pass Percentage Calculation
+8. Data Visualization
 
-## Dataset Information
-The sample dataset contains 10 students and 4 subjects:
-- Python
-- Maths
-- English
-- Computer
-
-**Passing Criteria:** A student must score at least 40 marks in every subject to pass.
-
-## Project Screenshots
+## 📊 Project Screenshots
 
 ### 1. Student Performance Analysis
-<img width="1135" height="582" alt="image" src="https://github.com/user-attachments/assets/7d7676ab-5b3b-4659-8d94-705d62b65d12" />
+
+<img width="1080" height="587" alt="image" src="https://github.com/user-attachments/assets/643b470d-4b4f-4d25-9f6c-f3c9cbde96fb" />
 
 
 ### 2. Subject-wise Average Marks
-<img width="823" height="546" alt="image" src="https://github.com/user-attachments/assets/7ba6e9b5-7628-4c88-98b7-fccab4483e8b" />
+<img width="875" height="538" alt="image" src="https://github.com/user-attachments/assets/a83e03bc-e1cc-4941-9505-2c17eff81700" />
 
 
 ### 3. Pass vs Fail Analysis
-<img width="647" height="583" alt="image" src="https://github.com/user-attachments/assets/ab0dabf8-6d07-40e8-904d-281dbeaecfcd" />
 
+<img width="622" height="582" alt="image" src="https://github.com/user-attachments/assets/d30df709-5a99-4624-91fc-687419cd175f" />
 
-## Files Included
-- `Student_Performance_Analysis.ipynb` – Python notebook.
-- `student_performance.csv` – Student dataset.
-- `student_performance.png` – Student performance graph.
-- `subject_average.png` – Subject-wise average graph.
-- `pass_fail_chart.png` – Pass and fail graph.
+## 📁 Project Files
 
-## How to Run the Project
-1. Download the project files.
+| File Name | Description |
+|---|---|
+| Student_Performance_Analysis.ipynb | Python notebook |
+| student_performance.csv | Student dataset |
+| student_performance.png | Student performance graph |
+| subject_average.png | Subject average graph |
+| pass_fail_chart.png | Pass/fail graph |
+
+## 🚀 How to Run the Project
+
+1. Download the repository files.
 2. Open Google Colab.
-3. Upload the `.ipynb` notebook.
-4. Upload the CSV dataset if required by the notebook.
-5. Run the code cells one by one.
+3. Upload the `Student_Performance_Analysis.ipynb` file.
+4. Upload the CSV dataset if required.
+5. Run the notebook cells one by one.
 
-## Conclusion
-This project helped me understand Python programming, data analysis using Pandas, and data visualization using Matplotlib.
+## 📈 Project Outcome
 
-## Author
-Rashi Bansal
+This project helped me understand:
 
-BCA – Artificial Intelligence and Data Science
+- Python programming fundamentals.
+- Data analysis using Pandas.
+- Data visualization using Matplotlib.
+- Working with CSV files.
+- Analysing and interpreting student performance.
+
+## 👩‍💻 Author
+
+**Rashi Bansal**
+
+BCA – Artificial Intelligence & Data Science
+
+## ⭐ Acknowledgement
+
+This project was developed as part of my learning journey in Python programming and Data Analysis.
